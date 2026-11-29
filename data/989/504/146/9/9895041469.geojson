@@ -9,6 +9,18 @@
     "geom:bbox":"29.31348,46.64668,29.31348,46.64668",
     "geom:latitude":46.64668,
     "geom:longitude":29.31348,
+    "gn:admin1_code":"67",
+    "gn:asciiname":"Marianca de Sus",
+    "gn:country_code":"MD",
+    "gn:dem":85,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":617128,
+    "gn:latitude":46.64668,
+    "gn:longitude":29.31348,
+    "gn:modification_date":"2016-04-10",
+    "gn:name":"Marianca de Sus",
+    "gn:timezone":"Europe/Chisinau",
     "iso:country":"MD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686373 (C\u0103u\u015feni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 617128: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/617128"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895041469,
-    "wof:lastmodified":1795735235,
+    "wof:lastmodified":1795932869,
     "wof:name":"Marianca de Sus",
     "wof:parent_id":85686373,
     "wof:placetype":"locality",

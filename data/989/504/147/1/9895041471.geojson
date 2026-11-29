@@ -9,6 +9,18 @@
     "geom:bbox":"27.07601,48.06204,27.07601,48.06204",
     "geom:latitude":48.06204,
     "geom:longitude":27.07601,
+    "gn:admin1_code":"73",
+    "gn:asciiname":"Badragii Noi",
+    "gn:country_code":"MD",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":829549,
+    "gn:latitude":48.06204,
+    "gn:longitude":27.07601,
+    "gn:modification_date":"2020-06-11",
+    "gn:name":"B\u0103dragii Noi",
+    "gn:timezone":"Europe/Chisinau",
     "iso:country":"MD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85686485 (Edine\u0163), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 829549: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/829549"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895041471,
-    "wof:lastmodified":1795735235,
+    "wof:lastmodified":1795932869,
     "wof:name":"B\u0103dragii Noi",
     "wof:parent_id":85686485,
     "wof:placetype":"locality",
